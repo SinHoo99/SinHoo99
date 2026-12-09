@@ -34,7 +34,7 @@
 ## 🏆 Problem Solving
 
 <a href="https://solved.ac/qlsqh509kr">
-  <img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=BOJ_ID" alt="Solved.ac Profile" />
+  <img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=qlsqh509kr" alt="Solved.ac Profile" />
 </a>
 
 <br/><br/>
